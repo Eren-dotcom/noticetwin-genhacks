@@ -1,0 +1,6 @@
+{
+  "name": "noticetwin",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node tests/test.mjs" }
+}

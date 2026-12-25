@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NoticeTwin — translation fact checker</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><img src="logo.svg" alt="" width="44" height="44">
+<div><h1>NoticeTwin</h1><p>Did the translation keep the facts? Dates, amounts, phone numbers, emails, links — checked deterministically, in your browser. Nothing is uploaded.</p></div></header>
+
+<div class="bar">
+  <button id="ex-clean">▶ Clean example</button>
+  <button id="ex-drifted">▶ Drifted example</button>
+  <button id="swap">⇄ Swap</button>
+  <button id="clear">Clear</button>
+  <span id="verdict" role="status"></span>
+</div>
+
+<main>
+  <section><label for="src">Source notice</label>
+    <textarea id="src" rows="7" placeholder="Paste the original notice…"></textarea>
+    <div class="pane" id="src-view" aria-label="Source with facts highlighted"></div></section>
+  <section><label for="trg">Translation</label>
+    <textarea id="trg" rows="7" placeholder="Paste its translation…"></textarea>
+    <div class="pane" id="trg-view" aria-label="Translation with facts highlighted"></div></section>
+</main>
+
+<section class="results">
+  <div class="score"><span id="score">—</span><small>fact-match score<br>(% of checked facts matching)</small></div>
+  <div><h2>Fact check</h2><p class="hint">Click an issue to highlight it in both texts. <span class="k matched">matched</span> <span class="k changed">changed</span> <span class="k missing">missing</span> <span class="k added">added</span></p>
+  <ul id="items"></ul></div>
+</section>
+
+<section class="notes">
+  <h2>How it decides</h2>
+  <p>Format-equivalent facts count as equal: ₹5,000 = ५,००० रुपये = Rs 5000 · 27 December 2026 = 27/12/2026 (DD/MM) = २७ दिसंबर २०२६ · 3:30 PM = 15:30 · +91 98765 43210 = 9876543210 · ₹5 lakh = ₹5,00,000. Severity: date / amount / phone / email / link / time = high, plain number / percent = medium.</p>
+  <p><strong>Honest limit:</strong> NoticeTwin checks extractable facts only. It cannot tell whether the words around them mean the same thing — a human still reads the translation.</p>
+  <button id="selftest">Run built-in self-test</button> <span id="selftest-out"></span>
+</section>
+<footer>Zero dependencies · works offline · your text never leaves this page</footer>
+<script src="core.js"></script><script src="app.js"></script>
+</body></html>

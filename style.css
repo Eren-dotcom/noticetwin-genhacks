@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#17202a;background:#f6f7f9}
+header{display:flex;gap:14px;align-items:center;padding:20px 24px;background:#0f2a43;color:#fff}
+header h1{margin:0;font-size:28px}header p{margin:2px 0 0;opacity:.88;max-width:760px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:14px 24px}
+button{font:inherit;padding:8px 14px;border:1px solid #0f2a43;border-radius:8px;background:#fff;cursor:pointer}
+button:hover{background:#e8f0f7}#verdict{font-weight:700;margin-left:6px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0 24px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+label{font-weight:700}textarea{width:100%;font:inherit;padding:10px;border:1px solid #b9c4cf;border-radius:10px;background:#fff}
+.pane{margin-top:8px;padding:12px;min-height:84px;background:#fff;border:1px solid #dbe2e9;border-radius:10px;white-space:pre-wrap;word-break:break-word}
+mark{padding:0 3px;border-radius:4px;cursor:pointer}
+mark.matched{background:#cdeccd}mark.changed{background:#ffd2c2}mark.missing{background:#ffb3b3}mark.added{background:#ffe28a}
+mark.focus{outline:3px solid #0f2a43}
+.results{display:grid;grid-template-columns:170px 1fr;gap:18px;margin:18px 24px;padding:16px;background:#fff;border-radius:12px;border:1px solid #dbe2e9}
+@media(max-width:760px){.results{grid-template-columns:1fr}}
+.score{text-align:center}.score span{font-size:56px;font-weight:800;color:#0f2a43;display:block}
+.score small{color:#5a6a78}.hint{color:#5a6a78;margin:4px 0}
+.k{padding:0 6px;border-radius:4px}.k.matched{background:#cdeccd}.k.changed{background:#ffd2c2}.k.missing{background:#ffb3b3}.k.added{background:#ffe28a}
+#items{list-style:none;padding:0;margin:0}#items li{padding:8px 10px;border-bottom:1px solid #eef1f4;cursor:pointer}
+#items li:hover,#items li.focus{background:#eef4fa}.sev-high{color:#b3261e;font-weight:700}.sev-medium{color:#9a6700;font-weight:700}
+.notes{margin:0 24px 18px;padding:16px;background:#fff;border-radius:12px;border:1px solid #dbe2e9}
+footer{padding:0 24px 24px;color:#5a6a78}
